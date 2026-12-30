@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Напоминания</string>
+    <string name="widget_large_name">Напоминания — Большой</string>
+    <string name="widget_large_description">Виджет на всю ширину экрана со списком напоминаний</string>
+    <string name="widget_compact_name">Напоминания — Компактный</string>
+    <string name="widget_compact_description">Компактный квадратный виджет со счётчиком напоминаний</string>
+    <string name="widget_empty_title">Нет напоминаний</string>
+    <string name="widget_empty_hint">Нажмите, чтобы добавить</string>
+</resources>

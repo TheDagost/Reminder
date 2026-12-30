@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_blue">#0A6EE0</color>
+    <color name="widget_bg">#1C1C1E</color>
+    <color name="widget_stroke">#22FFFFFF</color>
+    <color name="widget_count_text">#FFFFFF</color>
+    <color name="widget_title_text">#F2F2F7</color>
+    <color name="widget_secondary_text">#98989F</color>
+    <color name="widget_overdue_text">#FF453A</color>
+    <color name="widget_checkbox_stroke">#636366</color>
+    <color name="widget_divider">#29FFFFFF</color>
+    <color name="widget_icon_tint">#98989F</color>
+    <color name="launcher_bg">#0A6EE0</color>
+</resources>
